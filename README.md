@@ -52,12 +52,33 @@ Connectivity controls are application-level simulation inputs, not physical netw
 
 ## Installation
 
-Use the existing Python 3.12 virtual environment. Avoid changing dependency versions for the review release.
+The project targets Python 3.12 and is intended to run locally on CPU. From a fresh clone, create a new virtual environment and install the pinned project dependencies:
 
 ```bash
 cd /path/to/fyp-asynchronous-fl
+python3.12 --version
+python3.12 -m venv .venv
 source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+# Required by src/data/pneumonia_mnist.py; not currently listed in requirements.txt
+python -m pip install medmnist==3.0.2 torchvision==0.29.2
 ```
+
+On Apple Silicon, use the Python 3.12 interpreter associated with the local environment. The repository's `requirements.txt` pins the working Flower, Ray, PyTorch, Streamlit and Plotly versions; the two explicit dataset-loader packages above match the current release environment. Do not install a second environment over `.venv`.
+
+### Download and prepare PneumoniaMNIST
+
+The dataset is downloaded on first use by the existing loader in `src/data/pneumonia_mnist.py`. It stores the official PneumoniaMNIST archive under `data/medmnist/`, creates the official `train`, `val` and `test` splits, converts images to one grayscale channel and applies the fixed normalisation `(mean=0.5, std=0.5)`. The training split is then partitioned deterministically across the three simulated clients with seed `2026`; validation and test data remain separate.
+
+After activating the environment, prepare the dataset with:
+
+```bash
+mkdir -p data/medmnist
+PYTHONPATH=. python -c "from src.data.pneumonia_mnist import load_pneumonia_mnist; datasets = load_pneumonia_mnist(root='data/medmnist', download=True); print({split: len(dataset) for split, dataset in datasets.items()})"
+```
+
+The expected official split sizes are `train=4708`, `val=524` and `test=624`. The downloaded `.npz` file is local data and is intentionally excluded from Git by `.gitignore`; each new clone downloads its own copy. Do not commit the dataset.
 
 ## Run the dashboard
 
@@ -99,6 +120,6 @@ Seeds and partitions are reproducible. Exact asynchronous arrival order may vary
 
 ## Preservation and review package
 
-The historical pre-Flower snapshot is `archive/stage2-pre-flower-20261201-082445.tar.gz`. The pre-review release snapshot is `archive/pre-review-release-20261205.tar.gz`.
+The historical pre-Flower snapshot is `archive/stage2-pre-flower-20261201-082445.tar.gz`. The pre-review release snapshot is `archive/pre-review-release-20261205.tar.gz`. These archive files are retained locally as historical evidence and are intentionally not included in the private GitHub repository.
 
 Do not include `.venv/`, `.pytest_cache/`, `__pycache__/`, `.DS_Store`, `results/flower_live/history/`, or transient `demo.pid` files in a review ZIP. Retain the source, tests, documentation, representative result files, `requirements.txt`, the dataset integrity metadata, and one representative checkpoint only if the ZIP size permits. Do not publish the dataset or private machine-specific paths publicly without checking project and dataset terms.
