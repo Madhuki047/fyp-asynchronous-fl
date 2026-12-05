@@ -1,0 +1,6 @@
+time,client,status
+0,Hospital_A,connected
+0,Hospital_B,connected
+0,Hospital_C,connected
+5,Hospital_B,disconnected
+10,Hospital_B,connected

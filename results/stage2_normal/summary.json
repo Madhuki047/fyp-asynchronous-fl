@@ -1,0 +1,42 @@
+{
+  "scenario": "A_normal_connectivity",
+  "seed": 2026,
+  "final_simulated_time": 12.0,
+  "final_model_version": 6,
+  "accepted_updates": 6,
+  "arrival_order": [
+    "client_0:update:0",
+    "client_1:update:0",
+    "client_0:update:1",
+    "client_2:update:0",
+    "client_1:update:1",
+    "client_2:update:1"
+  ],
+  "staleness": [
+    0,
+    1,
+    1,
+    3,
+    1,
+    1
+  ],
+  "client_sample_counts": {
+    "client_0": 64,
+    "client_1": 64,
+    "client_2": 64
+  },
+  "class_distribution": {
+    "client_0": {
+      "0": 405,
+      "1": 1165
+    },
+    "client_1": {
+      "0": 405,
+      "1": 1165
+    },
+    "client_2": {
+      "0": 404,
+      "1": 1164
+    }
+  }
+}

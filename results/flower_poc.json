@@ -1,0 +1,17 @@
+{
+  "sent": 3,
+  "replies": [
+    {
+      "request_id": "poc-2",
+      "client_node": 17038151742549509284
+    },
+    {
+      "request_id": "poc-0",
+      "client_node": 11743795186224903898
+    },
+    {
+      "request_id": "poc-1",
+      "client_node": 16169333765697730119
+    }
+  ]
+}

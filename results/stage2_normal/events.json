@@ -1,0 +1,338 @@
+[
+  {
+    "simulated_time": 0.0,
+    "event_type": "event_dispatched",
+    "event_id": "client_0:train:0",
+    "dispatched_event_type": "client_0:train"
+  },
+  {
+    "simulated_time": 0.0,
+    "event_type": "model_downloaded",
+    "client_id": "client_0",
+    "model_version": 0,
+    "participation": 0
+  },
+  {
+    "simulated_time": 0.0,
+    "event_type": "local_training_started",
+    "client_id": "client_0",
+    "model_version": 0,
+    "computation_duration": 1.0,
+    "participation": 0
+  },
+  {
+    "simulated_time": 0.0,
+    "event_type": "local_training_completed",
+    "client_id": "client_0",
+    "model_version": 0,
+    "computation_duration": 1.0,
+    "training_loss": 0.6927992552518845,
+    "participation": 0
+  },
+  {
+    "simulated_time": 0.0,
+    "event_type": "event_dispatched",
+    "event_id": "client_1:train:0",
+    "dispatched_event_type": "client_1:train"
+  },
+  {
+    "simulated_time": 0.0,
+    "event_type": "model_downloaded",
+    "client_id": "client_1",
+    "model_version": 0,
+    "participation": 0
+  },
+  {
+    "simulated_time": 0.0,
+    "event_type": "local_training_started",
+    "client_id": "client_1",
+    "model_version": 0,
+    "computation_duration": 3.0,
+    "participation": 0
+  },
+  {
+    "simulated_time": 0.0,
+    "event_type": "local_training_completed",
+    "client_id": "client_1",
+    "model_version": 0,
+    "computation_duration": 3.0,
+    "training_loss": 0.6888549029827118,
+    "participation": 0
+  },
+  {
+    "simulated_time": 0.0,
+    "event_type": "event_dispatched",
+    "event_id": "client_2:train:0",
+    "dispatched_event_type": "client_2:train"
+  },
+  {
+    "simulated_time": 0.0,
+    "event_type": "model_downloaded",
+    "client_id": "client_2",
+    "model_version": 0,
+    "participation": 0
+  },
+  {
+    "simulated_time": 0.0,
+    "event_type": "local_training_started",
+    "client_id": "client_2",
+    "model_version": 0,
+    "computation_duration": 5.0,
+    "participation": 0
+  },
+  {
+    "simulated_time": 0.0,
+    "event_type": "local_training_completed",
+    "client_id": "client_2",
+    "model_version": 0,
+    "computation_duration": 5.0,
+    "training_loss": 0.6934713423252106,
+    "participation": 0
+  },
+  {
+    "simulated_time": 2.0,
+    "event_type": "event_dispatched",
+    "event_id": "client_0:update:0:upload",
+    "dispatched_event_type": "client_0:upload"
+  },
+  {
+    "simulated_time": 2.0,
+    "event_type": "upload_arrived",
+    "client_id": "client_0",
+    "update_id": "client_0:update:0",
+    "connected": true
+  },
+  {
+    "simulated_time": 2.0,
+    "event_type": "update_submitted",
+    "client_id": "client_0",
+    "update_id": "client_0:update:0",
+    "status": "accepted",
+    "accepted": true,
+    "model_version_before": 0,
+    "model_version_after": 1,
+    "staleness": 0,
+    "aggregation_weight": 0.5,
+    "communication_delay": 1.0
+  },
+  {
+    "simulated_time": 2.0,
+    "event_type": "event_dispatched",
+    "event_id": "client_0:train:1",
+    "dispatched_event_type": "client_0:train"
+  },
+  {
+    "simulated_time": 2.0,
+    "event_type": "model_downloaded",
+    "client_id": "client_0",
+    "model_version": 1,
+    "participation": 1
+  },
+  {
+    "simulated_time": 2.0,
+    "event_type": "local_training_started",
+    "client_id": "client_0",
+    "model_version": 1,
+    "computation_duration": 1.0,
+    "participation": 1
+  },
+  {
+    "simulated_time": 2.0,
+    "event_type": "local_training_completed",
+    "client_id": "client_0",
+    "model_version": 1,
+    "computation_duration": 1.0,
+    "training_loss": 0.6892507374286652,
+    "participation": 1
+  },
+  {
+    "simulated_time": 4.0,
+    "event_type": "event_dispatched",
+    "event_id": "client_1:update:0:upload",
+    "dispatched_event_type": "client_1:upload"
+  },
+  {
+    "simulated_time": 4.0,
+    "event_type": "upload_arrived",
+    "client_id": "client_1",
+    "update_id": "client_1:update:0",
+    "connected": true
+  },
+  {
+    "simulated_time": 4.0,
+    "event_type": "update_submitted",
+    "client_id": "client_1",
+    "update_id": "client_1:update:0",
+    "status": "accepted",
+    "accepted": true,
+    "model_version_before": 1,
+    "model_version_after": 2,
+    "staleness": 1,
+    "aggregation_weight": 0.25,
+    "communication_delay": 1.0
+  },
+  {
+    "simulated_time": 4.0,
+    "event_type": "event_dispatched",
+    "event_id": "client_0:update:1:upload",
+    "dispatched_event_type": "client_0:upload"
+  },
+  {
+    "simulated_time": 4.0,
+    "event_type": "upload_arrived",
+    "client_id": "client_0",
+    "update_id": "client_0:update:1",
+    "connected": true
+  },
+  {
+    "simulated_time": 4.0,
+    "event_type": "update_submitted",
+    "client_id": "client_0",
+    "update_id": "client_0:update:1",
+    "status": "accepted",
+    "accepted": true,
+    "model_version_before": 2,
+    "model_version_after": 3,
+    "staleness": 1,
+    "aggregation_weight": 0.25,
+    "communication_delay": 1.0
+  },
+  {
+    "simulated_time": 4.0,
+    "event_type": "event_dispatched",
+    "event_id": "client_1:train:1",
+    "dispatched_event_type": "client_1:train"
+  },
+  {
+    "simulated_time": 4.0,
+    "event_type": "model_downloaded",
+    "client_id": "client_1",
+    "model_version": 3,
+    "participation": 1
+  },
+  {
+    "simulated_time": 4.0,
+    "event_type": "local_training_started",
+    "client_id": "client_1",
+    "model_version": 3,
+    "computation_duration": 3.0,
+    "participation": 1
+  },
+  {
+    "simulated_time": 4.0,
+    "event_type": "local_training_completed",
+    "client_id": "client_1",
+    "model_version": 3,
+    "computation_duration": 3.0,
+    "training_loss": 0.6630680114030838,
+    "participation": 1
+  },
+  {
+    "simulated_time": 6.0,
+    "event_type": "event_dispatched",
+    "event_id": "client_2:update:0:upload",
+    "dispatched_event_type": "client_2:upload"
+  },
+  {
+    "simulated_time": 6.0,
+    "event_type": "upload_arrived",
+    "client_id": "client_2",
+    "update_id": "client_2:update:0",
+    "connected": true
+  },
+  {
+    "simulated_time": 6.0,
+    "event_type": "update_submitted",
+    "client_id": "client_2",
+    "update_id": "client_2:update:0",
+    "status": "accepted",
+    "accepted": true,
+    "model_version_before": 3,
+    "model_version_after": 4,
+    "staleness": 3,
+    "aggregation_weight": 0.125,
+    "communication_delay": 1.0
+  },
+  {
+    "simulated_time": 6.0,
+    "event_type": "event_dispatched",
+    "event_id": "client_2:train:1",
+    "dispatched_event_type": "client_2:train"
+  },
+  {
+    "simulated_time": 6.0,
+    "event_type": "model_downloaded",
+    "client_id": "client_2",
+    "model_version": 4,
+    "participation": 1
+  },
+  {
+    "simulated_time": 6.0,
+    "event_type": "local_training_started",
+    "client_id": "client_2",
+    "model_version": 4,
+    "computation_duration": 5.0,
+    "participation": 1
+  },
+  {
+    "simulated_time": 6.0,
+    "event_type": "local_training_completed",
+    "client_id": "client_2",
+    "model_version": 4,
+    "computation_duration": 5.0,
+    "training_loss": 0.6758169084787369,
+    "participation": 1
+  },
+  {
+    "simulated_time": 8.0,
+    "event_type": "event_dispatched",
+    "event_id": "client_1:update:1:upload",
+    "dispatched_event_type": "client_1:upload"
+  },
+  {
+    "simulated_time": 8.0,
+    "event_type": "upload_arrived",
+    "client_id": "client_1",
+    "update_id": "client_1:update:1",
+    "connected": true
+  },
+  {
+    "simulated_time": 8.0,
+    "event_type": "update_submitted",
+    "client_id": "client_1",
+    "update_id": "client_1:update:1",
+    "status": "accepted",
+    "accepted": true,
+    "model_version_before": 4,
+    "model_version_after": 5,
+    "staleness": 1,
+    "aggregation_weight": 0.25,
+    "communication_delay": 1.0
+  },
+  {
+    "simulated_time": 12.0,
+    "event_type": "event_dispatched",
+    "event_id": "client_2:update:1:upload",
+    "dispatched_event_type": "client_2:upload"
+  },
+  {
+    "simulated_time": 12.0,
+    "event_type": "upload_arrived",
+    "client_id": "client_2",
+    "update_id": "client_2:update:1",
+    "connected": true
+  },
+  {
+    "simulated_time": 12.0,
+    "event_type": "update_submitted",
+    "client_id": "client_2",
+    "update_id": "client_2:update:1",
+    "status": "accepted",
+    "accepted": true,
+    "model_version_before": 5,
+    "model_version_after": 6,
+    "staleness": 1,
+    "aggregation_weight": 0.25,
+    "communication_delay": 1.0
+  }
+]

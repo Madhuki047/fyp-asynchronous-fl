@@ -1,0 +1,43 @@
+# Local Python environments and generated caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local datasets and generated model binaries
+data/medmnist/*.npz
+*.pt
+*.pth
+
+# Runtime controls, logs, checkpoints and mutable live-run outputs
+results/flower_live/control.json
+results/flower_live/demo.pid
+results/flower_live/run_status.json
+results/flower_live/run_manifest.json
+results/flower_live/global_model_final.pt
+results/flower_live/flower_process.log
+results/flower_live/history/
+results/review_verify/
+results/review_recovery/
+
+# Local snapshots/backups and machine metadata
+archive/
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Credentials and private local configuration
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+secrets*.json
+
+# Editor and OS metadata
+.vscode/*.log
+.idea/
