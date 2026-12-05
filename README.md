@@ -61,11 +61,9 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
-# Required by src/data/pneumonia_mnist.py; not currently listed in requirements.txt
-python -m pip install medmnist==3.0.2 torchvision==0.29.2
 ```
 
-On Apple Silicon, use the Python 3.12 interpreter associated with the local environment. The repository's `requirements.txt` pins the working Flower, Ray, PyTorch, Streamlit and Plotly versions; the two explicit dataset-loader packages above match the current release environment. Do not install a second environment over `.venv`.
+On Apple Silicon, use the Python 3.12 interpreter associated with the local environment. The repository's `requirements.txt` pins the working Flower, Ray, PyTorch, torchvision, MedMNIST, Streamlit and Plotly versions. Do not install a second environment over `.venv`.
 
 ### Download and prepare PneumoniaMNIST
 
