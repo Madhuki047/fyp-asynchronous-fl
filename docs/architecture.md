@@ -52,11 +52,52 @@ The active Flower path uses one application-level policy across all scenarios. A
 - **C:** temporary disconnections/reconnections, fixed baseline delays.
 - **D:** the same interruption policy and schedule as C, combined with variable delays.
 
-Partitions, initialisation, local training configuration, aggregation policy and evaluation data remain fixed across scenarios. Only the stated delay and connectivity factors vary.
+The automated runner keeps `partition_seed=2026` fixed across repetitions while
+the training/model seed may be 2026, 2027 or 2028. Partitions, local training
+configuration, aggregation policy and evaluation data remain fixed across
+scenarios; only the stated delay, connectivity and training seed factors vary.
+
+The automated profiles are implemented in `src/flower_async/scenarios.py` and
+executed by `experiments/run_async_scenario.py`. Scenarios B and D use the same
+seeded delay values (`0.1`, `0.2`, `0.5` and `1.0` seconds); Scenarios C and D
+use the same two `client_1` interruption intervals. The pilot runner writes a
+new output directory and refuses to overwrite an existing one.
+
+The automated delay is an application-level one-way delay. Due-time queues hold
+server-to-client model dispatches and client-to-server reply availability
+without sleeping in the server send loop, so one client's delay does not block
+unrelated clients. It is not a physical-network measurement. Estimated
+communication volume is the tensor payload size for one model download plus one
+model upload per completed job; protocol framing and transport overhead are
+excluded. Elapsed time and local computation duration remain observed
+wall-clock measurements.
 
 ## Evaluation and logging
 
 Comparisons are made at equal simulated/observed elapsed time and equal accepted-update count. An equal-update comparison is emitted only when every run in that comparison reaches the requested count. Metrics include validation and final-test loss, accuracy, precision, recall, F1, ROC-AUC, PR-AUC (average precision from positive-class probabilities), confusion matrices, prediction distributions, convergence, accepted/rejected/duplicate updates, local computation duration, communication delay, version staleness, aggregation weight and recovery latency. JSONL event records contain the client, update, versions, event type, status and timing fields needed for replay. Each run also writes a manifest, final checkpoint and status file. Seeds and partitions are reproducible, but Flower/Ray scheduling order is recorded rather than assumed deterministic.
+
+Pilot experiments intentionally set `evaluate_test=false`. They assess the
+validation trajectory only; the held-out test set should be evaluated once per
+completed final research run after the experimental configuration is frozen.
+
+Example validation-only pilot command:
+
+```bash
+./.venv/bin/python experiments/run_async_scenario.py \
+  --scenario A \
+  --seed 2026 \
+  --run-duration 60 \
+  --max-updates-per-client 10
+```
+
+Replace `A` with `B`, `C` or `D`. Each run is written below
+`results/automated/scenario_<scenario>_seed_<seed>/` and includes the scenario
+profile, JSONL events, manifest, status and checkpoint.
+
+The stopping rule is 30 accepted updates (10 per client) when all work drains,
+or the wall-clock budget. At budget expiry, no new delayed jobs are launched;
+already-returned replies may drain, while disconnected buffered replies remain
+recorded and the run terminates as `time_budget_expired`.
 
 ## Live dashboard boundary
 
@@ -71,4 +112,4 @@ is logged separately from measured local computation duration. The dashboard arc
 
 ## Preservation
 
-The submitted pre-Flower tree is preserved at `archive/stage2-pre-flower-20261201-082445.tar.gz`. The current pre-review release is preserved at `archive/pre-review-release-20261205.tar.gz`. The repository has no usable Git metadata in this checkout, so these archives are local history snapshots instead of commits.
+The submitted pre-Flower tree is preserved at `archive/stage2-pre-flower-20261201-082445.tar.gz`. The current pre-review release is preserved at `archive/pre-review-release-20261205.tar.gz`. These archives remain local historical snapshots; the active review repository is maintained through Git history.

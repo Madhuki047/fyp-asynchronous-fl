@@ -23,11 +23,12 @@ def train(message: Message, context) -> Message:
     client_id = str(config["client_id"])
     client_index = int(config["client_index"])
     seed = int(config["seed"])
+    partition_seed = int(config.get("partition_seed", 2026))
     datasets = load_pneumonia_mnist(root=str(config["data_root"]), download=False)
     partitions = partition_indices_stratified(
         datasets["train"].labels,
         client_ids=("client_0", "client_1", "client_2"),
-        seed=seed,
+        seed=partition_seed,
     )
     indices = partitions.client_indices[f"client_{client_index}"]
     model = PneumoniaCNN()
