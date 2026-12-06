@@ -1,0 +1,16 @@
+{
+  "scenario": "A",
+  "description": "Fixed baseline delay, no disconnections",
+  "delay_mode": "fixed",
+  "fixed_delay_seconds": 0.2,
+  "variable_delay_values_seconds": [
+    0.1,
+    0.2,
+    0.5,
+    1.0
+  ],
+  "delay_seed": 2028,
+  "connectivity_schedule": [],
+  "connectivity_policy": "buffer_completed_reply_until_reconnection",
+  "delay_policy": "non_blocking_one_way_application_delay"
+}

@@ -1,0 +1,27 @@
+{
+  "scenario": "C",
+  "description": "Fixed baseline delay with temporary disconnections",
+  "delay_mode": "fixed",
+  "fixed_delay_seconds": 0.2,
+  "variable_delay_values_seconds": [
+    0.1,
+    0.2,
+    0.5,
+    1.0
+  ],
+  "delay_seed": 2027,
+  "connectivity_schedule": [
+    {
+      "client_id": "client_1",
+      "start_seconds": 0.8,
+      "end_seconds": 4.0
+    },
+    {
+      "client_id": "client_1",
+      "start_seconds": 8.0,
+      "end_seconds": 11.0
+    }
+  ],
+  "connectivity_policy": "buffer_completed_reply_until_reconnection",
+  "delay_policy": "non_blocking_one_way_application_delay"
+}

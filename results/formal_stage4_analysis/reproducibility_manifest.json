@@ -1,0 +1,23 @@
+{
+  "formal_root": "results/formal_stage3_seeded",
+  "central_root": "results/centralised",
+  "output": "results/formal_stage4_analysis",
+  "runs": [
+    "scenario_A_seed_2026",
+    "scenario_A_seed_2027",
+    "scenario_A_seed_2028",
+    "scenario_B_seed_2026",
+    "scenario_B_seed_2027",
+    "scenario_B_seed_2028",
+    "scenario_C_seed_2026",
+    "scenario_C_seed_2027",
+    "scenario_C_seed_2028",
+    "scenario_D_seed_2026",
+    "scenario_D_seed_2027",
+    "scenario_D_seed_2028"
+  ],
+  "commands": [
+    ".venv/bin/python experiments/run_async_scenario.py --scenario {A|B|C|D} --seed {2026|2027|2028} --partition-seed 2026 --output-root results/formal_stage3_seeded --max-updates-per-client 10 --run-duration 60 --local-epochs 1 --base-coefficient 0.5 --with-test-evaluation",
+    ".venv/bin/python experiments/analyse_formal_campaign.py"
+  ]
+}

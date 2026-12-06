@@ -1,0 +1,8 @@
+{
+  "equal_time_rule": "last recorded accepted update at or before each requested elapsed time; no interpolation",
+  "equal_update_rule": "eligible only when every included run reaches the requested accepted-update count",
+  "source_artefacts": [
+    "results/automated",
+    "results/centralised"
+  ]
+}

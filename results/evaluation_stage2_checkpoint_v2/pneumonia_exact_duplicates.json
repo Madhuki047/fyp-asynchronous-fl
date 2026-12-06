@@ -1,0 +1,37 @@
+{
+  "archive": "data/medmnist/pneumoniamnist.npz",
+  "split_sizes": {
+    "train": 4708,
+    "val": 524,
+    "test": 624
+  },
+  "within_split_exact_duplicate_counts": {
+    "train": 18,
+    "val": 0,
+    "test": 3
+  },
+  "cross_split_exact_duplicates": {
+    "train_vs_val": {
+      "duplicate_images": 8,
+      "hashes": [
+        "1fd01b240e1d04bfdf084ebca5d500701b316813dbbee17eb4fc97ffad38b938",
+        "38e8ddcd4ea2c87a5be5381504deb4039f498825ae9d5713f21fbdb6a566219f",
+        "438fe0181644ffadc8452e22789797519d914f20351605bcac86a19aac2b2305",
+        "78c6abde1004232843eba994363b816d4ca78c46281c42e806b01d9df3cf32d6",
+        "b63f2116b113dc5cc161db516dcdf25a73f685cd4861d3868a9656fd4cfd0b22",
+        "bb4ff9a14dcb1f75af45d24ff83cf67d69e70a4ed26a108b4042fabdc975f556",
+        "c753d5f1e298d4d2557e78fcbaccfeae1936744a47d9f9a9b06b97df5e084b36",
+        "de04f5438377ec4231858a2da285fa3d264c819b4e9f640531577f1be88ee23a"
+      ]
+    },
+    "train_vs_test": {
+      "duplicate_images": 0,
+      "hashes": []
+    },
+    "val_vs_test": {
+      "duplicate_images": 0,
+      "hashes": []
+    }
+  },
+  "method": "SHA-256 of raw contiguous image bytes; labels are not included in the image identity"
+}
