@@ -1,0 +1,392 @@
+{
+  "positive_class": {
+    "label": 1,
+    "meaning": "Pneumonia",
+    "score_definition": "positive-class probability"
+  },
+  "asynchronous_runs": [
+    {
+      "scenario": "A",
+      "seed": 2026,
+      "available_metrics": [
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "roc_auc",
+        "pr_auc",
+        "loss"
+      ],
+      "confusion_matrix": [
+        [
+          158,
+          76
+        ],
+        [
+          16,
+          374
+        ]
+      ],
+      "all_required_metrics_available": true,
+      "confusion_matrix_is_2x2": true
+    },
+    {
+      "scenario": "A",
+      "seed": 2027,
+      "available_metrics": [
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "roc_auc",
+        "pr_auc",
+        "loss"
+      ],
+      "confusion_matrix": [
+        [
+          131,
+          103
+        ],
+        [
+          5,
+          385
+        ]
+      ],
+      "all_required_metrics_available": true,
+      "confusion_matrix_is_2x2": true
+    },
+    {
+      "scenario": "A",
+      "seed": 2028,
+      "available_metrics": [
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "roc_auc",
+        "pr_auc",
+        "loss"
+      ],
+      "confusion_matrix": [
+        [
+          138,
+          96
+        ],
+        [
+          5,
+          385
+        ]
+      ],
+      "all_required_metrics_available": true,
+      "confusion_matrix_is_2x2": true
+    },
+    {
+      "scenario": "B",
+      "seed": 2026,
+      "available_metrics": [
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "roc_auc",
+        "pr_auc",
+        "loss"
+      ],
+      "confusion_matrix": [
+        [
+          138,
+          96
+        ],
+        [
+          7,
+          383
+        ]
+      ],
+      "all_required_metrics_available": true,
+      "confusion_matrix_is_2x2": true
+    },
+    {
+      "scenario": "B",
+      "seed": 2027,
+      "available_metrics": [
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "roc_auc",
+        "pr_auc",
+        "loss"
+      ],
+      "confusion_matrix": [
+        [
+          108,
+          126
+        ],
+        [
+          2,
+          388
+        ]
+      ],
+      "all_required_metrics_available": true,
+      "confusion_matrix_is_2x2": true
+    },
+    {
+      "scenario": "B",
+      "seed": 2028,
+      "available_metrics": [
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "roc_auc",
+        "pr_auc",
+        "loss"
+      ],
+      "confusion_matrix": [
+        [
+          130,
+          104
+        ],
+        [
+          3,
+          387
+        ]
+      ],
+      "all_required_metrics_available": true,
+      "confusion_matrix_is_2x2": true
+    },
+    {
+      "scenario": "C",
+      "seed": 2026,
+      "available_metrics": [
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "roc_auc",
+        "pr_auc",
+        "loss"
+      ],
+      "confusion_matrix": [
+        [
+          138,
+          96
+        ],
+        [
+          8,
+          382
+        ]
+      ],
+      "all_required_metrics_available": true,
+      "confusion_matrix_is_2x2": true
+    },
+    {
+      "scenario": "C",
+      "seed": 2027,
+      "available_metrics": [
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "roc_auc",
+        "pr_auc",
+        "loss"
+      ],
+      "confusion_matrix": [
+        [
+          96,
+          138
+        ],
+        [
+          2,
+          388
+        ]
+      ],
+      "all_required_metrics_available": true,
+      "confusion_matrix_is_2x2": true
+    },
+    {
+      "scenario": "C",
+      "seed": 2028,
+      "available_metrics": [
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "roc_auc",
+        "pr_auc",
+        "loss"
+      ],
+      "confusion_matrix": [
+        [
+          118,
+          116
+        ],
+        [
+          3,
+          387
+        ]
+      ],
+      "all_required_metrics_available": true,
+      "confusion_matrix_is_2x2": true
+    },
+    {
+      "scenario": "D",
+      "seed": 2026,
+      "available_metrics": [
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "roc_auc",
+        "pr_auc",
+        "loss"
+      ],
+      "confusion_matrix": [
+        [
+          137,
+          97
+        ],
+        [
+          7,
+          383
+        ]
+      ],
+      "all_required_metrics_available": true,
+      "confusion_matrix_is_2x2": true
+    },
+    {
+      "scenario": "D",
+      "seed": 2027,
+      "available_metrics": [
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "roc_auc",
+        "pr_auc",
+        "loss"
+      ],
+      "confusion_matrix": [
+        [
+          98,
+          136
+        ],
+        [
+          2,
+          388
+        ]
+      ],
+      "all_required_metrics_available": true,
+      "confusion_matrix_is_2x2": true
+    },
+    {
+      "scenario": "D",
+      "seed": 2028,
+      "available_metrics": [
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "roc_auc",
+        "pr_auc",
+        "loss"
+      ],
+      "confusion_matrix": [
+        [
+          129,
+          105
+        ],
+        [
+          3,
+          387
+        ]
+      ],
+      "all_required_metrics_available": true,
+      "confusion_matrix_is_2x2": true
+    }
+  ],
+  "centralised_runs": [
+    {
+      "seed": 2026,
+      "available_metrics": [
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "roc_auc",
+        "pr_auc",
+        "loss"
+      ],
+      "confusion_matrix": [
+        [
+          156,
+          78
+        ],
+        [
+          6,
+          384
+        ]
+      ],
+      "all_required_metrics_available": true,
+      "confusion_matrix_is_2x2": true
+    },
+    {
+      "seed": 2027,
+      "available_metrics": [
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "roc_auc",
+        "pr_auc",
+        "loss"
+      ],
+      "confusion_matrix": [
+        [
+          160,
+          74
+        ],
+        [
+          5,
+          385
+        ]
+      ],
+      "all_required_metrics_available": true,
+      "confusion_matrix_is_2x2": true
+    },
+    {
+      "seed": 2028,
+      "available_metrics": [
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "roc_auc",
+        "pr_auc",
+        "loss"
+      ],
+      "confusion_matrix": [
+        [
+          146,
+          88
+        ],
+        [
+          1,
+          389
+        ]
+      ],
+      "all_required_metrics_available": true,
+      "confusion_matrix_is_2x2": true
+    }
+  ],
+  "metrics": [
+    "accuracy",
+    "precision",
+    "recall",
+    "f1",
+    "roc_auc",
+    "pr_auc",
+    "loss"
+  ]
+}

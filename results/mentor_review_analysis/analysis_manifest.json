@@ -1,0 +1,26 @@
+{
+  "source_formal_root": "results/formal_stage3_seeded",
+  "source_central_root": "results/centralised",
+  "output": "results/mentor_review_analysis",
+  "scenarios": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "aggregation": "mean with observed min-max bands across seeds; no interpolation or smoothing",
+  "files": [
+    "convergence_by_seed.csv",
+    "aggregated_convergence.csv",
+    "predictive_metrics_by_run.csv",
+    "record_audit.json",
+    "predictive_metrics_verification.json",
+    "resource_cost_definitions.md",
+    "alpha_sensitivity_feasibility.md"
+  ]
+}

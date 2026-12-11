@@ -1,0 +1,127 @@
+{
+  "expected_runs": 12,
+  "runs": [
+    {
+      "scenario": "A",
+      "seed": 2026,
+      "status": "completed",
+      "accepted_updates": 30,
+      "per_update_validation_accuracy": true,
+      "per_update_validation_loss": true,
+      "final_test_event": true,
+      "missing_fields": []
+    },
+    {
+      "scenario": "A",
+      "seed": 2027,
+      "status": "completed",
+      "accepted_updates": 30,
+      "per_update_validation_accuracy": true,
+      "per_update_validation_loss": true,
+      "final_test_event": true,
+      "missing_fields": []
+    },
+    {
+      "scenario": "A",
+      "seed": 2028,
+      "status": "completed",
+      "accepted_updates": 30,
+      "per_update_validation_accuracy": true,
+      "per_update_validation_loss": true,
+      "final_test_event": true,
+      "missing_fields": []
+    },
+    {
+      "scenario": "B",
+      "seed": 2026,
+      "status": "completed",
+      "accepted_updates": 30,
+      "per_update_validation_accuracy": true,
+      "per_update_validation_loss": true,
+      "final_test_event": true,
+      "missing_fields": []
+    },
+    {
+      "scenario": "B",
+      "seed": 2027,
+      "status": "completed",
+      "accepted_updates": 30,
+      "per_update_validation_accuracy": true,
+      "per_update_validation_loss": true,
+      "final_test_event": true,
+      "missing_fields": []
+    },
+    {
+      "scenario": "B",
+      "seed": 2028,
+      "status": "completed",
+      "accepted_updates": 30,
+      "per_update_validation_accuracy": true,
+      "per_update_validation_loss": true,
+      "final_test_event": true,
+      "missing_fields": []
+    },
+    {
+      "scenario": "C",
+      "seed": 2026,
+      "status": "completed",
+      "accepted_updates": 30,
+      "per_update_validation_accuracy": true,
+      "per_update_validation_loss": true,
+      "final_test_event": true,
+      "missing_fields": []
+    },
+    {
+      "scenario": "C",
+      "seed": 2027,
+      "status": "completed",
+      "accepted_updates": 30,
+      "per_update_validation_accuracy": true,
+      "per_update_validation_loss": true,
+      "final_test_event": true,
+      "missing_fields": []
+    },
+    {
+      "scenario": "C",
+      "seed": 2028,
+      "status": "completed",
+      "accepted_updates": 30,
+      "per_update_validation_accuracy": true,
+      "per_update_validation_loss": true,
+      "final_test_event": true,
+      "missing_fields": []
+    },
+    {
+      "scenario": "D",
+      "seed": 2026,
+      "status": "completed",
+      "accepted_updates": 30,
+      "per_update_validation_accuracy": true,
+      "per_update_validation_loss": true,
+      "final_test_event": true,
+      "missing_fields": []
+    },
+    {
+      "scenario": "D",
+      "seed": 2027,
+      "status": "completed",
+      "accepted_updates": 30,
+      "per_update_validation_accuracy": true,
+      "per_update_validation_loss": true,
+      "final_test_event": true,
+      "missing_fields": []
+    },
+    {
+      "scenario": "D",
+      "seed": 2028,
+      "status": "completed",
+      "accepted_updates": 30,
+      "per_update_validation_accuracy": true,
+      "per_update_validation_loss": true,
+      "final_test_event": true,
+      "missing_fields": []
+    }
+  ],
+  "errors": [],
+  "complete": true
+}

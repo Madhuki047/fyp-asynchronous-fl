@@ -1,0 +1,98 @@
+{
+  "accepted_updates": 30,
+  "accepted_updates_by_client": {
+    "client_0": 10,
+    "client_1": 10,
+    "client_2": 10
+  },
+  "asynchronous_order_is_runtime_observed": true,
+  "base_coefficient": 0.5,
+  "buffered_updates": 1,
+  "checkpoint_path": "results/alpha_sensitivity_D/alpha_0.5/scenario_D_seed_2028/global_model_final.pt",
+  "client_class_counts": {
+    "client_0": {
+      "0": 405,
+      "1": 1165
+    },
+    "client_1": {
+      "0": 405,
+      "1": 1165
+    },
+    "client_2": {
+      "0": 404,
+      "1": 1164
+    }
+  },
+  "client_partition_sizes": {
+    "client_0": 1570,
+    "client_1": 1570,
+    "client_2": 1568
+  },
+  "communication_delay_seconds": 0.0,
+  "communication_measurement": "estimated tensor payload bytes; protocol framing and transport overhead excluded",
+  "completed_training_jobs_by_client": {
+    "client_0": 10,
+    "client_1": 10,
+    "client_2": 10
+  },
+  "dataset_sizes": {
+    "test": 624,
+    "train": 4708,
+    "val": 524
+  },
+  "elapsed_time_measurement": "observed wall-clock seconds",
+  "estimated_communication_bytes": 25283040,
+  "estimated_model_bytes_per_direction": 421384,
+  "evaluate_test": true,
+  "finished_at": 1796591378.306335,
+  "global_version": 30,
+  "max_updates_per_client": 10,
+  "partition_seed": 2026,
+  "recovery_latencies_seconds": [
+    1.9867375000030734,
+    0.042007583018857986
+  ],
+  "run_duration_seconds": 60.0,
+  "runtime": {
+    "flower": "1.43.0",
+    "python": "3.12.10",
+    "ray": "2.55.1",
+    "torch": "2.15.0"
+  },
+  "scenario": {
+    "connectivity_policy": "buffer_completed_reply_until_reconnection",
+    "connectivity_schedule": [
+      {
+        "client_id": "client_1",
+        "end_seconds": 4.0,
+        "start_seconds": 0.8
+      },
+      {
+        "client_id": "client_1",
+        "end_seconds": 11.0,
+        "start_seconds": 8.0
+      }
+    ],
+    "delay_mode": "variable",
+    "delay_policy": "non_blocking_one_way_application_delay",
+    "delay_seed": 2028,
+    "description": "Seeded variable delays with temporary disconnections",
+    "fixed_delay_seconds": 0.2,
+    "scenario": "D",
+    "variable_delay_values_seconds": [
+      0.1,
+      0.2,
+      0.5,
+      1.0
+    ]
+  },
+  "seed": 2028,
+  "started_at": 1796591350.01652,
+  "status": "completed",
+  "training": {
+    "batch_size": 32,
+    "device": "cpu",
+    "learning_rate": 0.001,
+    "local_epochs": 1
+  }
+}

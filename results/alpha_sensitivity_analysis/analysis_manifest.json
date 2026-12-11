@@ -1,0 +1,19 @@
+{
+  "analysis": "isolated Scenario D alpha sensitivity",
+  "alphas": [
+    0.2,
+    0.5,
+    1.0
+  ],
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "input_root": "results/alpha_sensitivity_D",
+  "output_root": "results/alpha_sensitivity_analysis",
+  "validation_trajectory_band": "mean line with min-max band across three recorded seed traces",
+  "average_precision_definition": "sklearn average_precision_score recorded as Average Precision (AP)",
+  "communication_definition": "estimated model tensor payload bytes; protocol overhead excluded",
+  "interpretation": "descriptive supplementary evidence for Scenario D; no universal optimum or significance claim"
+}
